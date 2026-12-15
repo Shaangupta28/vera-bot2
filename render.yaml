@@ -12,6 +12,6 @@ services:
       - key: TEAM_NAME
         value: Shaan Gupta
       - key: CONTACT_EMAIL
-        value: your-email@example.com
+        value: shaan.gupta.ug23@nsut.ac.in
       # Optional: set in the Render dashboard (not here) to enable LLM polish
       # - ANTHROPIC_API_KEY  or  OPENAI_API_KEY
